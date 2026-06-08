@@ -16,9 +16,13 @@ app.get('/api/info', (req, res) => {
     });
 });
 
-app.listen(PORT, () => {
-    console.log(`-----------------------------------------`);
-    console.log(`Server đang chạy tại: http://localhost:${PORT}`);
-    console.log(`Nhấn Ctrl + C để dừng Server`);
-    console.log(`-----------------------------------------`);
-});
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`-----------------------------------------`);
+        console.log(`Server đang chạy tại: http://localhost:${PORT}`);
+        console.log(`Nhấn Ctrl + C để dừng Server`);
+        console.log(`-----------------------------------------`);
+    });
+}
+
+module.exports = app;
