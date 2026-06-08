@@ -22,6 +22,7 @@ if (require.main === module) {
         console.log(`Server đang chạy tại: http://localhost:${PORT}`);
         console.log(`Nhấn Ctrl + C để dừng Server`);
         console.log(`-----------------------------------------`);
+        console.log(`Đang khởi động Server...`);
     });
 }
 
